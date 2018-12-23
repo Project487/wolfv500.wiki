@@ -9,4 +9,4 @@ Input of non standard signals to the ecu (eg oil pressure, brake pedal, fuel lev
 Some data to be sent via bluetooth to the Racechrono Android race app. 
 
 
-How to and code example to follow.
+How to and code examples to follow.
