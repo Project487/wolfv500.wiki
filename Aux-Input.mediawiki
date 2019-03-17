@@ -22,12 +22,32 @@ Voltage divider example (VDO oil pressure sensor):
 R1 is a calculated value; for low resistance use wire wound 5W resistors.
 R2 is the sensor resistance.
 
-Calculate max voltage    (Aux pin voltage V) / 12 = R2 / (R1 + R2)
+Calculate R1:
+                                   (R1 + R2) / R2 = 12 / 5
+                                    5 * (R1 + R2) = 12 * R2
+                                  5 * R1 + 5 * R2 = 12 * R2
+                                           5 * R1 = 7 * R2
+                                               R1 = 7 * R2 / 5
+                                                  = 7 * 200 / 5
+                                                  = 280
+Nearest but greater available is 330 ohms
+
+Hence find range of input voltages
+
+Calculate max voltage:    
+                         (Aux pin voltage V) / 12 = R2 / (R1 + R2)
                                                 V = 12 * R2 / (R1 + R2)
                                                   = 12 * 200 / 530
                                                   = 4.53
 
-Calculate min voltage    (Aux pin voltage V) / 12 = R2 / (R1 + R2)
+Calculate min voltage    
+                         (Aux pin voltage V) / 12 = R2 / (R1 + R2)
                                                 V = 12 * R2 / (R1 + R2)
                                                   = 12 * 10 / 340
                                                   = 0.35
+
+Use these voltages to construct the calibration table for the Aux pin.  The Curve Wizard in the Tools menu makes this easy assuming the calibration is linear. For example: 
+Point 1 (0,0),
+Point 2 (0.35,0),
+Point 3 (4.53,1023),
+Point 4 (4.98,0).
