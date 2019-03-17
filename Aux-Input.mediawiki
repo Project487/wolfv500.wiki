@@ -50,4 +50,4 @@ Use these voltages to construct the calibration table for the Aux pin.  The Curv
 Point 1 (0,0),
 Point 2 (0.35,0),
 Point 3 (4.53,1023),
-Point 4 (4.98,0).
+Point 4 (4.98,1023).
