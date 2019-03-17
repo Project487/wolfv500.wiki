@@ -10,7 +10,7 @@ Speed sensor: Factory reed switch built into diff output, 8 pulses/revolution. (
 
 Speed sensor is set up in 'Sensor Config' page, where Aux pin is allocated and some factor to relate the pulse frequency and vehicle speed is defined.  The derivation of this factor is unknown.  Make sure the allocated pin is not used by any other input or output.
 
-Voltage divider example:
+Voltage divider example (VDO oil pressure sensor):
 
  12V ------R1=330-------------R2=200-------ground
                      |
