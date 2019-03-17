@@ -20,7 +20,7 @@ Voltage divider example (VDO oil pressure sensor):
                output to Aux pin
 
 R1 is a calculated value; for low resistance use wire wound 5W resistors.
-R2 is the sensor resistance.
+R2 is the sensor's maximum resistance. Most automotive sensors seem to range from very small minimum resistances to low maximum resistances (tens or hundreds ohms).
 
 Calculate R1:
                                    (R1 + R2) / R2 = 12 / 5
