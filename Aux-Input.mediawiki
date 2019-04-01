@@ -20,7 +20,8 @@ Voltage divider example (VDO oil pressure sensor):
                output to Aux pin
 
 R1 is a calculated value; for low resistance use wire wound 5W resistors.
-R2 is the sensor's maximum resistance. Most automotive sensors seem to range from very small minimum resistances to low maximum resistances (tens or hundreds ohms).
+R2 is the sensor's maximum resistance. 
+Most automotive sensors seem to range from very small minimum resistances to low maximum resistances (tens or hundreds ohms).  For example, VDO oil pressure sender 0 psi == 10 ohms, 75 psi == 200 ohms; fuel sender EMPTY == 84 ohms, FULL == 14 ohms.  A linear relationship is assumed for interpolation; this is very close for the oil pressure sender and good enough for fuel level.  The Wolf V500/V550 has calibration tables to vary this if necessary. 
 
 Calculate R1:
                                    (R1 + R2) / R2 = 12 / 5
@@ -34,13 +35,15 @@ Nearest but greater available is 330 ohms
 
 Hence find range of input voltages
 
-Calculate max voltage:    
+Calculate max voltage: (Max pressure 75 PSI == 200 ohms) 
+   
                          (Aux pin voltage V) / 12 = R2 / (R1 + R2)
                                                 V = 12 * R2 / (R1 + R2)
                                                   = 12 * 200 / 530
                                                   = 4.53
 
-Calculate min voltage    
+Calculate min voltage:  (Min pressure 0 PSI == 10 ohms) 
+
                          (Aux pin voltage V) / 12 = R2 / (R1 + R2)
                                                 V = 12 * R2 / (R1 + R2)
                                                   = 12 * 10 / 340
